@@ -93,3 +93,12 @@ and set activ to false. Horst will do the rest for you, as you can see in the lo
 09:01:50.704 [info] terminated thing with result : "Mail_Client"
 ```
 
+Note:
+
+If you also had installed [Moni](https://github.com/ulfa/moni) on your machine you can have a look at your new thing. ... more later
+
+Now well implement the sending of an email with the mail_client thing.
+
+
+
+
