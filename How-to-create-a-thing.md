@@ -84,3 +84,12 @@ mail_client_driver:init('[{options,[{use_ssl,true},{host,"smtp.gmail.com"},{port
 08:58:40.517 [info] Application horst started on node 'horst@ua-TA880GB' gen_smtpc_sup started ... 
 ```
 
+If you want to disable the mail_client thing you don't have to stop horst. you only edit the things.config
+and set activ to false. Horst will do the rest for you, as you can see in the log.
+
+```erlang
+09:01:50.699 [info] Config file : "things.config" must be updated!
+09:01:50.703 [info] update the list of sensors and actors, because the things.config changed
+09:01:50.704 [info] terminated thing with result : "Mail_Client"
+```
+
