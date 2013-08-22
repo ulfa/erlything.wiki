@@ -99,6 +99,11 @@ If you also had installed [Moni](https://github.com/ulfa/moni) on your machine y
 
 Now well implement the sending of an email with the mail_client thing.
 
-
+```erlang
+handle_msg([Node ,Sensor, Id, Time, "RISING"], Config, Module_config) ->
+	Options = proplists:get_value(options, Module_config, []), 
+	gen_smtpc:send({"sender ", "lillyhorst"}, "uangermann@googlemail.com", "Test", "Test Body", Options),
+	Config.
+```
 
 
