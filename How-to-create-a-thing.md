@@ -27,3 +27,16 @@ handle_msg([Node ,Sensor, Id, Time, Body], Config, Module_config) ->
 
 2. Edit the things.config and add the new driver
 
+The things.config is the configuration file where you can enable/disable and configure your things. 
+
+```erlang
+{thing, "Mail_Client", 
+	[
+	{type, actor}, 
+	{driver, {mail_client_driver, handle_msg}, [{init, true, [{options, [{use_ssl, true}, {host, "smtp.gmail.com"}, {port, 465}]}]}]},
+	{activ, true},
+	{timer, 0},
+	{database, []},
+	{description, "Mail Client for sending notification."}
+	]}.
+```
