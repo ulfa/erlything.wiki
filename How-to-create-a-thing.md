@@ -25,7 +25,7 @@ handle_msg([Node ,Sensor, Id, Time, Body], Config, Module_config) ->
 	Config.
 ```
 
-2. Edit the things.config and add the new driver
+#things.config
 
 The things.config is the configuration file where you can enable/disable and configure your things. 
 
@@ -102,8 +102,14 @@ Now well implement the sending of an email with the mail_client thing.
 ```erlang
 handle_msg([Node ,Sensor, Id, Time, "RISING"], Config, Module_config) ->
 	Options = proplists:get_value(options, Module_config, []), 
-	gen_smtpc:send({"sender ", "lillyhorst"}, "uangermann@googlemail.com", "Test", "Test Body", Options),
+	gen_smtpc:send({"sender ", "password"}, "to", "Test", "Test Body", Options),
 	Config.
 ```
+
+From the module config we take the options list, because we need this for sending the email. We return the whole config in the last line, because the config is stored in the thing. ... more later
+
+That's all about the implementation. You only have to replace sender, passwort and to with real values.
+
+# Messages.config
 
 
