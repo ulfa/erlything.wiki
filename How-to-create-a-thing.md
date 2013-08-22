@@ -53,3 +53,34 @@ Here, the module config contains the following elements :
 The timer is not used
 The database is not used
 The description contains only text which describes the thing.
+
+Now we can go into the horst directory and compile everthing.
+
+```bash
+ua@ua-TA880GB:~/Dropbox/projects/erlang/sensor/horst$ make
+==> goldrush (compile)
+==> lager (compile)
+==> gpio (compile)
+==> erlib (compile)
+==> sue (compile)
+==> gen_smtpc (compile)
+Compiled src/gen_smtpc_app.erl
+Compiled src/gen_smtpc_sup.erl
+Compiled src/gen_smtpc.erl
+==> horst (compile)
+==> horst (compile)
+``` 
+
+if you don't get any error you can start horst by typing:
+
+```bash 
+ua@ua-TA880GB:~/Dropbox/projects/erlang/sensor/horst$./dev.sh
+```
+In the log output you will see that the init function of the mail_client_driver is called and
+that the gen_smtpc application is started.
+
+```erlang
+mail_client_driver:init('[{options,[{use_ssl,true},{host,"smtp.gmail.com"},{port,465}]}]')
+08:58:40.517 [info] Application horst started on node 'horst@ua-TA880GB' gen_smtpc_sup started ... 
+```
+
