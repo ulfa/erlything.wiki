@@ -23,7 +23,7 @@ init(Config) ->
 
 handle_msg([Node ,Sensor, Id, Time, Body], Config, Module_config) ->
 	{init, Flag, [{options,Options}]} = lists:keyfind(init, 1, Module_config),
-	gen_smtpc:send({"uangermann@gmail.com", "vonelu86"}, "uangermann@gmail.com", "Motion detected", "Motion detected", Options),
+	gen_smtpc:send({"sender", "password"}, "to", "Motion detected", "Motion detected", Options),
 	lager:info("send mail notification"),
 	Config.
 ```
