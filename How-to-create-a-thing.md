@@ -40,3 +40,8 @@ The things.config is the configuration file where you can enable/disable and con
 	{description, "Mail Client for sending notification."}
 	]}.
 ```
+
+The new thing is named "Mail_Client". The name must be unique in your enviroment. 
+The thing is from type actor. 
+The driver tag describes the your thing. You can read like this:
+The driver is implemented in the module mail_client_driver and entry function is handle_msg. Note: it is implicit that you have 3 arguments. The arguments are: Message, Config, Module Config.
