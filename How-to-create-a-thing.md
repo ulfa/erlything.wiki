@@ -116,4 +116,23 @@ That's all about the implementation. You only have to replace sender, passwort a
 
 # Messages.config
 
+Now your thing is ready to work, but wait a second. WHo or what will trigger the mail_client to send a mail?
+In this example, the mail_client will send a message if the motion sender detects a motion. The motion sender is deployed on another raspberry pi. It sends messages in form of :
+
+[<<"horst@raspberrypi">>,<<"hc_sr501_driver">>,<<"0">>,<<"63544382862">>,"RISING"] 
+
+* horst@raspberrypi the node from which the message comes from
+* hc_sr501_driver the driver / module which created the message
+* 0 is the id of the driver / module. 
+* 63544382862 the time when the message was created
+* "RISING" the body of the message. Here it means, that the motion sender detected a motion.
+
+Now we edit our messages.config file to say that our mail_client will react on this message.
+
+```erlang
+{mail_client_driver, [{<<"horst@raspberrypi">>,<<"hc_sr501_driver">>,<<"0">>}]}.
+```
+
+If horst was stopped and you start horst again, the mail_client will act on the messages from the motion sender. If horst is already running, the messages.config will be reloaded and that's all.
+
 
