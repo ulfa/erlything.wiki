@@ -54,6 +54,8 @@ The timer is not used
 The database is not used
 The description contains only text which describes the thing.
 
+# Try it
+
 Now we can go into the horst directory and compile everthing.
 
 ```bash
@@ -96,6 +98,8 @@ and set activ to false. Horst will do the rest for you, as you can see in the lo
 Note:
 
 If you also had installed [Moni](https://github.com/ulfa/moni) on your machine you can have a look at your new thing. ... more later
+
+# Complete the implementation
 
 Now well implement the sending of an email with the mail_client thing.
 
