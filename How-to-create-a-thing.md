@@ -19,10 +19,12 @@ Ok, let's start
 
 init(Config) ->
 	lager:info("mail_client_driver:init('~p')", [Config]),	
-        application:start(ssl),
 	application:start(gen_smtpc).
 
 handle_msg([Node ,Sensor, Id, Time, Body], Config, Module_config) ->
+	{init, Flag, [{options,Options}]} = lists:keyfind(init, 1, Module_config),
+	gen_smtpc:send({"uangermann@gmail.com", "vonelu86"}, "uangermann@gmail.com", "Motion detected", "Motion detected", Options),
+	lager:info("send mail notification"),
 	Config.
 ```
 
@@ -135,5 +137,4 @@ Now we edit our messages.config file to say that our mail_client will react on t
 ```
 
 If horst was stopped and you start horst again, the mail_client will act on the messages from the motion sender. If horst is already running, the messages.config will be reloaded and that's all.
-
 
