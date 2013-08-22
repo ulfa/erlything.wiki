@@ -19,6 +19,7 @@ Ok, let's start
 
 init(Config) ->
 	lager:info("mail_client_driver:init('~p')", [Config]),	
+        application:start(ssl),
 	application:start(gen_smtpc).
 
 handle_msg([Node ,Sensor, Id, Time, Body], Config, Module_config) ->
