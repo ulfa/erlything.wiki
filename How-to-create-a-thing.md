@@ -44,4 +44,12 @@ The things.config is the configuration file where you can enable/disable and con
 The new thing is named "Mail_Client". The name must be unique in your enviroment. 
 The thing is from type actor. 
 The driver tag describes the your thing. You can read like this:
-The driver is implemented in the module mail_client_driver and entry function is handle_msg. Note: it is implicit that you have 3 arguments. The arguments are: Message, Config, Module Config.
+The driver is implemented in the module mail_client_driver and entry function is handle_msg. Note: it is implicit that you have 3 arguments. The arguments are: Message, Config, Module-Config.
+
+Here, the module config contains the following elements :
+* init true means that we need a init function inside our driver and that it will be called during init phase. 
+* options [list of parameters] These option are passed to gen_smtpc application when we send an email.
+
+The timer is not used
+The database is not used
+The description contains only text which describes the thing.
