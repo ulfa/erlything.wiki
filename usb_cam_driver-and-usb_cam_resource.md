@@ -23,6 +23,9 @@ last_shot is used internal and stores the time when the last photo is taken.
 
 ## Raspberry Pi -> Synology NAS Setup
 
+In my env i have a raspberry which takes the photos and an raspberry which host the web applications. So,
+i had to do the following step on both machines. 
+
 In your /etc/fstap file you have to insert the following line.
 
 ```bash
