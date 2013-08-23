@@ -26,6 +26,8 @@ last_shot is used internal and stores the time when the last photo is taken.
 In my env i have a raspberry which takes the photos and an raspberry which host the web applications. So,
 i had to do the following step on both machines. 
 
+Follow the instructions to setup the NAS : [NAS ](http://v1chak.blogspot.de/2013/03/raspbianraspbmc-how-to-mount-nfs.html)
+
 In your /etc/fstap file you have to insert the following line.
 
 ```bash
