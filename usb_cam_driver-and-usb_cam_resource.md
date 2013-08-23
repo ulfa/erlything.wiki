@@ -17,7 +17,20 @@ In your things.config file you have set activ to true and you have to configure 
 In my enviroment i set the path to /home/pi/photos
 
 ```erlang
-{path, "/home/pi/photos"} 
+[{path, "/home/pi/photos"}, {last_shot, 0}]
 ```
+last_shot is used internal and stores the time when the last photo is taken.
 
 ## Raspberry Pi -> Synology NAS Setup
+
+In your /etc/fstap file you have to insert the following line.
+
+```bash
+IP_OF_YOUR_NAS:/volume1/usbcam /home/pi/photos nfs nouser,rsize=8192,wsize=8192,atime,auto,rw,dev,exec,suid 0 0
+```
+
+and then you can mount it with :
+
+```bash
+sudo mount -a -o nolock
+```
