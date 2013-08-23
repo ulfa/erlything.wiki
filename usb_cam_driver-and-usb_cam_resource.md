@@ -12,4 +12,12 @@ sudo apt-get install streamer
 ```
 
 ## Configuration
+
+In your things.config file you have set activ to true and you have to configure the path to the photo store.
+In my enviroment i set the path to /home/pi/photos
+
+```erlang
+{path, "/home/pi/photos"} 
+```
+
 ## Raspberry Pi -> Synology NAS Setup
