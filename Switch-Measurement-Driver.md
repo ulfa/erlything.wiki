@@ -29,3 +29,9 @@ Example:
 {{switch_measurement_driver,"default"}, [{<<"leni@ua-TA880GB">>,<<"transmitter_433_resource">>,<<"default">>},
 ```
 
+#Screenshot
+
+Here is a screenshot from the swtich measurement resource.
+
+![switch measurement ](https://lh3.googleusercontent.com/e4o3TvzZeC1Tae1SCdLi98yU4fOpLWhUwgvSbok6mp4=w243-h205-p-no)
+
