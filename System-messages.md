@@ -12,4 +12,4 @@ Thing is started  | When a thing is started successfully*  |
 Thing is stopped  | When a thing is stopped successfully*  |
 
 
-* This messages are only on remote nodes visible, because the message_counter is not available on startup localy
+* This messages are available after a successful start. Thing which are started during startup can't be monitored yet. 
