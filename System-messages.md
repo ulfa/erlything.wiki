@@ -8,3 +8,8 @@ The format a this kind of message is the same as any message. Only the sender (t
 message           |comment                                 |
 ------------------|----------------------------------------|
 System is started!| When the system is started successfully|
+Thing is started  | When a thing is started successfully*  |
+Thing is stopped  | When a thing is stopped successfully*  |
+
+
+* This messages are only on remote nodes visible, because the message_counter is not available on startup localy
