@@ -8,8 +8,8 @@ The format a this kind of message is the same as any message. Only the sender (t
 message           |comment                                 |
 ------------------|----------------------------------------|
 System is started!| When the system is started successfully|
-Thing is started  | When a thing is started successfully*  |
-Thing is stopped  | When a thing is stopped successfully*  |
+{thing,"Max_Cube"}{state,"started"}  | When a thing is started successfully*  |
+{thing,"Max_Cube"}{state,"stopped"}  | When a thing is stopped successfully*  |
 
 
 * This messages are available after a successful start. Thing which are started during startup can't be monitored yet. 
