@@ -10,6 +10,7 @@ message           |comment                                 |
 System is started!| When the system is started successfully|
 {thing,"Max_Cube"}{state,"started"}  | When a thing is started successfully*  |
 {thing,"Max_Cube"}{state,"stopped"}  | When a thing is stopped successfully*  |
+Config file : "things.config" was changed, it must be updated | When the config has changed |
 
 
 * This messages are available after a successful start. Thing which are started during startup can't be monitored yet. 
