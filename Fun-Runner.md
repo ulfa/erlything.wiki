@@ -1,5 +1,5 @@
 Rule:
-
+```erlang
 fun(Pid, Name, Body) -> 
   case Body of 
     "off" -> ok; 
@@ -8,3 +8,4 @@ fun(Pid, Name, Body) ->
         _ -> ok 
   end 
 end.
+```
