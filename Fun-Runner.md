@@ -1,4 +1,9 @@
-Rule:
+
+
+Rule :
+
+The following rule will switch on a light and after 20 seconds, the light will switched off.
+
 ```erlang
 fun(Pid, Name, Body) -> 
   case Body of 
