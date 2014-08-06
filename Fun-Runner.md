@@ -1,5 +1,4 @@
 
-
 Rule :
 
 The following rule will switch on a light and after 20 seconds, the light will switched off.
@@ -12,5 +11,16 @@ fun(Pid, Name, Body) ->
                  sensor:send_after(Pid, Name, 20000, [], {"Licht","11111 2","0"});
         _ -> ok 
   end 
+end.
+```
+
+When we get an motion detected signal, then we will inform the alarm thing to play a sound.
+
+```erlang
+fun(Pid, Name, [Body]) -> 
+  case Body of
+    "on" -> sensor:send([], Name, "on");
+    _ -> ok
+  end
 end.
 ```
