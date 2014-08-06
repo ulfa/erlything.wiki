@@ -1,4 +1,3 @@
-
 Rule :
 
 The following rule will switch on a light and after 20 seconds, the light will switched off.
@@ -17,10 +16,10 @@ end.
 When we get an motion detected signal, then we will inform the alarm thing to play a sound.
 
 ```erlang
-fun(Pid, Name, [Body]) -> 
+fun(Pid, Name, Body) ->  
   case Body of
-    "on" -> sensor:send([], Name, "on");
+    "on" -> sensor:send([], Name, "on"),
+            sensor:send([], Name, [{to,"ua@innoq.com"}, {subject,"Alarm"}, {content, "somebody is in your house!"}]);
     _ -> ok
   end
-end.
-```
+end.```
