@@ -7,7 +7,13 @@
 
 ## write an integration thing
 
+
 - your integration thing will register as an observer to the integration application. If the thing
 gets a message from the application, this message will be transformed in an erlyThing message and 
 thrown in the system.
 
+# Orchestration 
+
+# implement the message you want to consume
+# write your orchestration thing 
+# use the fun_runner to orchestrate  
