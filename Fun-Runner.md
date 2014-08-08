@@ -22,4 +22,11 @@ fun(Pid, Name, Body) ->
             sensor:send([], Name, [{to,"ua@innoq.com"}, {subject,"Alarm"}, {content, "somebody is in your house!"}]);
     _ -> ok
   end
-end.```
+end.
+```
+Sends only an on singnal. If a driver registrier to this event, you can play, for example, a sound.
+```erlang
+fun(Pid, Name, Body) -> 
+  sensor:send([], Name, "on") 
+end.
+```
