@@ -30,3 +30,19 @@ fun(Pid, Name, Body) ->
   sensor:send([], Name, "on") 
 end.
 ```
+
+Switch on the light when the actual time is between 8:00 and 19:00 o'clock. 
+
+```erlang
+fun(Pid, Name, Body) -> 
+  case Body of 
+    "off" -> ok; 
+    "on" -> case date:is_time_in_range({08,00,00}, {19,00,00}, time()) of
+                    true -> ok;
+                    false -> sensor:send([], Name, {"Licht","11111 2","1"}),
+                                sensor:send_after(Pid, Name, 20000, [], {"Licht","11111 2","0"})
+                end;
+        _ -> ok 
+  end 
+end.
+```
