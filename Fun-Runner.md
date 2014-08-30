@@ -50,7 +50,7 @@ end.
 Fail Over:
 When the node 'erlything1@macbook-pro' dies, than the thing 'Database' will be started on the local node.
 
-``èrlang
+```erlang
 fun(Name, Pid, [Payload]) -> 
     case Payload of 
        {error,{dead,'erlything1@macbook-pro'}} -> node_config:set_active("Database", true), ok; 
