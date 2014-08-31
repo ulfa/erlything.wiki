@@ -1,3 +1,5 @@
+The following Makefile copies the tar to the raspberry pis
+
 ```Make
 cperlything :
         $(MAKE) -C erlything cpall HOST=ronja USR=pi
