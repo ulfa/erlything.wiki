@@ -54,6 +54,7 @@ When the node 'erlything1@macbook-pro' dies, than the thing 'Database' will be s
 fun(Name, Pid, [Payload]) -> 
     case Payload of 
        {error,{dead,'erlything1@macbook-pro'}} -> node_config:set_active("Database", true), ok; 
+       {info,{alive,'erlything1@macbook-pro'}} -> node_config:set_active("Database", false), ok; 
       _Any -> nothing_to_do 
      end
 end.
