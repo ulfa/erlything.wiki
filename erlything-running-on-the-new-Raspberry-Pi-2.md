@@ -16,3 +16,5 @@ the reader some details.
 
 When you look at the screenshot with the system information you see, that the whole
 system only uses ~ 20MB of memory! 
+
+![system ](https://drive.google.com/file/d/0Bw5-KsRDlkk1S0pDN09ESm5VQ00/view?usp=sharing)
